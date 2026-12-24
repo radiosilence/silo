@@ -2,13 +2,13 @@
 
 Unofficial games for the Apple TV+ series *Silo*, played in the browser.
 
-https://radiosilence.github.io/silo/
+https://silo.radiosilence.dev/
 
 - **Which job would you have?** (`site/role/`): twenty-one questions assign you to one of eleven departments: Mechanical, IT, Judicial, the Sheriff's Office, the Mayor's Office, Supply, the Farms, Medical, the Porters, Maintenance and Mining.
 - **Which resident are you?** (`site/character/`): sixteen questions matched against fifteen residents' personnel files, from Juliette Nichols to Solo.
 - **Silo Trumps** (`site/trumps/`): a Top Trumps style game of thirty-five cards from Silo 18, Silo 17 and the world before the silos, played against Solo (random picks), Camille Sims (her card's highest number, with a quarter of picks random) or Bernard Holland (the stat that ranks highest against the whole deck).
 
-The same three games exist for [The Gentlemen](https://radiosilence.github.io/gentlemen/) and [Slow Horses](https://radiosilence.github.io/slowhorses/), with the same layout, so a visitor who knows one site knows the others.
+The same three games exist for [The Gentlemen](https://gentlemen.radiosilence.dev/) and [Slow Horses](https://slowhorses.radiosilence.dev/), with the same layout, so a visitor who knows one site knows the others.
 
 ## Why it is built this way
 
